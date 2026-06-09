@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanjana R - Resume</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 9.6pt;
+      line-height: 1.15;
+      color: #111;
+      background: #ececec;
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .page {
+      width: 21cm;
+      min-height: 29.7cm;
+      background: #fff;
+      padding: 0.65cm 0.9cm;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    }
+
+    h1 {
+      font-size: 15.5pt;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .headline {
+      font-weight: 700;
+      font-size: 10.2pt;
+      margin-bottom: 3px;
+    }
+
+    .contact {
+      font-size: 8.8pt;
+      margin-bottom: 5px;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .contact a {
+      color: #111;
+      text-decoration: none;
+    }
+
+    section {
+      margin-top: 10px;
+    }
+
+    h2 {
+      font-size: 10.2pt;
+      text-transform: uppercase;
+      border-bottom: 1.2px solid #111;
+      margin-bottom: 2px;
+      padding-bottom: 1px;
+      letter-spacing: 0.5px;
+    }
+
+    p {
+      margin-bottom: 3px;
+      text-align: justify;
+    }
+
+    ul {
+      margin-left: 16px;
+      margin-bottom: 2px;
+    }
+
+    li {
+      margin-bottom: 0.5px;
+      text-align: justify;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-top: 2px;
+    }
+
+    .role {
+      font-weight: 700;
+      font-size: 9.8pt;
+    }
+
+    .org {
+      font-style: italic;
+      font-size: 9.4pt;
+      margin-bottom: 1px;
+    }
+
+    .date {
+      font-size: 9.0pt;
+      white-space: nowrap;
+    }
+
+    .skills p { margin-bottom: 2px; }
+
+    @media print {
+      @page { size: A4; margin: 0; }
+      body { background: #fff; padding: 0; }
+      .page {
+        width: auto;
+        min-height: auto;
+        padding: 0.5cm 0.75cm;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>SANJANA R</h1>
+      <div class="headline">National Finalist | Full-Stack Developer | AI and Data Science Student</div>
+      <div class="contact">
+        Coimbatore, India | +91 9943992355 | sanjanaramesh0808@gmail.com |
+        <a href="https://www.linkedin.com/in/sanjana-ramesh-403768395/">linkedin.com/in/sanjana-ramesh-403768395/</a> |
+        <a href="https://github.com/sazzysara">github.com/sazzysara</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        B.Tech student (AI and Data Science) with hands-on ownership of frontend and backend systems, focused on shipping reliable products fast.
+        Built production-style workflows using React, Python, FastAPI, Supabase, and GCP infrastructure. Seeking to contribute to Peblo Conjure by
+        building AI content automation features, data ingestion pipelines, and clean CI/CD driven deployments.
+      </p>
+    </section>
+
+    <section class="skills">
+      <h2>Technical Skills</h2>
+      <p><strong>Frontend:</strong> React, Next.js, Vite, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS</p>
+      <p><strong>Backend:</strong> Python, FastAPI, Flask, Uvicorn, REST API design, async workflows</p>
+      <p><strong>Data and Cloud:</strong> Supabase (PostgreSQL, RLS), SQL, pgvector, GCP Compute Engine, API integrations</p>
+      <p><strong>DevOps and Quality:</strong> Git, GitHub, CI/CD, GitHub Actions (workflow familiarity), Docker (basic), Linux, debugging and issue resolution</p>
+      <p><strong>AI Integration:</strong> Gemini API workflows, RAG pipelines, model routing and tool-calling patterns</p>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+
+      <div class="row">
+        <div class="role">Open Source Contributor & Campus Ambassador | GirlScript Summer of Code</div>
+        <div class="date">May 2026 - Present</div>
+      </div>
+      <div class="org">GSSoC</div>
+      <ul>
+        <li>Contributed to multiple open-source repositories by developing new features and fixing bugs, while successfully merging pull requests.</li>
+        <li>Spearheaded community outreach and led Git/GitHub workshops to onboard students into the GSSoC open-source ecosystem.</li>
+      </ul>
+
+      <div class="row">
+        <div class="role">Web Developer</div>
+        <div class="date">Apr 2026 - Present</div>
+      </div>
+      <div class="org">CyberLabs (Digital Agency), Coimbatore</div>
+      <ul>
+        <li>Created modern, responsive web experiences by combining clean design principles with efficient frontend development using HTML, CSS, JavaScript, and React.js.</li>
+        <li>Worked as a Full Stack Developer and delivered end-to-end frontend and backend web applications, improving digital engagement by 40% and page performance by 30%.</li>
+      </ul>
+
+      <div class="row">
+        <div class="role">Student Partner</div>
+        <div class="date">2026 - Present</div>
+      </div>
+      <div class="org">Internshala, Coimbatore</div>
+      <ul>
+        <li>Promoted internship opportunities and guided students toward role-aligned programs through campus outreach initiatives.</li>
+      </ul>
+    </section>
+      <h2>Selected Projects</h2>
+    <section>
+        <div class="row">
+        <div class="role">PRAJA – AI-Powered Grievance Platform (India Innovates 2026 Finalist)</div>
+        <div class="date">Mar 2026</div>
+      </div>
+      <ul>
+        <li>Designed and developed an omnichannel civic grievance platform supporting complaint registration across Web, WhatsApp, SMS, and Voice IVR, routing public issues into structured trackable workflows.</li>
+        <li>Created multi-user collaborative roles (Citizen, Call Agent, Ward/Department Officer, Supervisor, Admin) with secure audit logging and role-based access control.</li>
+        <li>Engineered an AI-assisted triage pipeline using custom classification rules to auto-categorize and assign incoming grievances to target departments.</li>
+        <li>Built automated SLA enforcement featuring 72-hour escalation timers and pushed real-time status updates via WebSockets and Server-Sent Events (SSE).</li>
+      </ul>
+
+      <div class="row">
+        <div class="role">CareerBridge - Placement Management Portal (Sri Eshwar College of Engineering)</div>
+        <div class="date">2026</div>
+      </div>
+      <ul>
+        <li>Developed an end-to-end placement portal with Next.js 16 (App Router), React 19, TypeScript, and Supabase, featuring dynamic tracking timelines and role-based access controls.</li>
+        <li>Optimized database performance by shifting dashboard aggregation from client-side JavaScript to PostgreSQL functions via Supabase RPCs, reducing network payload and latency.</li>
+        <li>Built robust data forms using React Hook Form + Zod, and configured downloadable reports via jsPDF-AutoTable and xlsx.</li>
+        <li>Designed highly responsive dashboard interfaces with Framer Motion, ag-grid-react, and Recharts.</li>
+        <li>Architected an AI Text-to-SQL query interface using Groq and Llama 3 (70B) to parse natural language prompts into read-only SQL via Supabase RPC.</li>
+      </ul>
+
+      <div class="row">
+        <div class="role">BIS Standard Discovery Engine</div>
+        <div class="date">2026 - Present</div>
+      </div>
+      <ul>
+        <li>Developed an AI-powered recommendation system to help Indian MSEs identify relevant building material standards using Retrieval-Augmented Generation (RAG).</li>
+        <li>Built a full-stack application using FastAPI and React with an intelligent document search workflow.Implemented semantic search using ChromaDB and HuggingFace embeddings for accurate standard retrieval.</li>
+        <li>Integrated Groq Llama 3.1 LLM for fast AI-powered responses and recommendations.Engineered multi-layer hallucination prevention techniques to improve reliability and avoid false recommendations.</li>
+        <li>Enhanced manufacturer productivity by reducing the effort required for standards identification and verification.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="row">
+        <div class="role">B.Tech in Artificial Intelligence and Data Science - Sri Eshwar College of Engineering</div>
+        <div class="date">2025 - 2029 (Expected)</div>
+      </div>
+      <ul>
+        <li>CGPA: 7.95 / 10.0 | Class X : 89.4% | Class XII : 94.8% </li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
